@@ -1,0 +1,291 @@
+@import "tailwindcss";
+
+@media screen and (max-width: 768px) {
+  input, select, textarea {
+    font-size: 16px !important;
+  }
+}
+
+:root {
+  --theme-bg-image: url('/theme_emerald.png');
+}
+
+@keyframes blob {
+  0% { transform: translate(0px, 0px) scale(1); }
+  33% { transform: translate(30px, -50px) scale(1.1); }
+  66% { transform: translate(-20px, 20px) scale(0.9); }
+  100% { transform: translate(0px, 0px) scale(1); }
+}
+.animate-blob { animation: blob 20s ease-in-out infinite alternate; }
+.animation-delay-2000 { animation-delay: 2s; }
+.animation-delay-4000 { animation-delay: 4s; }
+
+[data-theme="meghivo1"] {
+  --color-emerald-50: var(--color-emerald-50);
+  --color-emerald-100: var(--color-emerald-100);
+  --color-emerald-200: var(--color-emerald-200);
+  --color-emerald-300: var(--color-rose-300);
+  --color-emerald-400: var(--color-rose-400);
+  --color-emerald-500: var(--color-rose-500);
+  --color-emerald-600: var(--color-rose-600);
+  --color-emerald-700: var(--color-rose-700);
+  --color-emerald-800: var(--color-rose-800);
+  --color-emerald-900: var(--color-rose-900);
+  --color-emerald-950: var(--color-rose-950);
+
+  --color-amber-50: var(--color-stone-50);
+  --color-amber-100: var(--color-stone-100);
+  --color-amber-200: var(--color-stone-200);
+  --color-amber-400: var(--color-stone-400);
+  --color-amber-500: var(--color-stone-500);
+  --color-amber-600: var(--color-stone-600);
+}
+
+[data-theme="meghivo2"] {
+  --color-emerald-50: var(--color-rose-50);
+  --color-emerald-100: var(--color-rose-100);
+  --color-emerald-200: var(--color-rose-200);
+  --color-emerald-300: var(--color-indigo-300);
+  --color-emerald-400: var(--color-indigo-400);
+  --color-emerald-500: var(--color-indigo-500);
+  --color-emerald-600: var(--color-indigo-600);
+  --color-emerald-700: var(--color-indigo-700);
+  --color-emerald-800: var(--color-indigo-800);
+  --color-emerald-900: var(--color-indigo-900);
+  --color-emerald-950: var(--color-indigo-950);
+
+  --color-amber-50: var(--color-sky-50);
+  --color-amber-100: var(--color-sky-100);
+  --color-amber-200: var(--color-sky-200);
+  --color-amber-400: var(--color-sky-400);
+  --color-amber-500: var(--color-sky-500);
+  --color-amber-600: var(--color-sky-600);
+}
+
+[data-theme="meghivo3"] {
+  --color-emerald-50: var(--color-emerald-50);
+  --color-emerald-100: var(--color-emerald-100);
+  --color-emerald-200: var(--color-emerald-200);
+  --color-emerald-300: var(--color-emerald-300);
+  --color-emerald-400: var(--color-slate-500);
+  --color-emerald-500: var(--color-slate-600);
+  --color-emerald-600: var(--color-slate-700);
+  --color-emerald-700: var(--color-slate-800);
+  --color-emerald-800: var(--color-slate-900);
+  --color-emerald-900: var(--color-slate-950);
+  --color-emerald-950: #0f172a;
+
+  --color-amber-50: var(--color-neutral-100);
+  --color-amber-100: var(--color-neutral-200);
+  --color-amber-200: var(--color-neutral-300);
+  --color-amber-400: var(--color-neutral-500);
+  --color-amber-500: var(--color-neutral-600);
+  --color-amber-600: var(--color-neutral-700);
+}
+
+[data-theme="amber"] {
+  --theme-bg-image: url('/theme_wildflowers.png');
+  --color-emerald-50: var(--color-yellow-50);
+  --color-emerald-100: var(--color-yellow-100);
+  --color-emerald-200: var(--color-yellow-200);
+  --color-emerald-300: var(--color-yellow-300);
+  --color-emerald-400: var(--color-yellow-400);
+  --color-emerald-500: var(--color-yellow-500);
+  --color-emerald-600: var(--color-yellow-600);
+  --color-emerald-700: var(--color-yellow-700);
+  --color-emerald-800: var(--color-yellow-800);
+  --color-emerald-900: var(--color-yellow-900);
+  --color-emerald-950: var(--color-yellow-950);
+
+  --color-amber-50: var(--color-fuchsia-50);
+  --color-amber-100: var(--color-fuchsia-100);
+  --color-amber-200: var(--color-fuchsia-200);
+  --color-amber-400: var(--color-fuchsia-400);
+  --color-amber-500: var(--color-fuchsia-500);
+  --color-amber-600: var(--color-fuchsia-600);
+}
+
+[data-theme="peach"] {
+  --theme-bg-image: url('/theme_peach.png');
+  --color-emerald-50: var(--color-orange-50);
+  --color-emerald-100: var(--color-orange-100);
+  --color-emerald-200: var(--color-orange-200);
+  --color-emerald-300: var(--color-orange-300);
+  --color-emerald-400: var(--color-orange-400);
+  --color-emerald-500: var(--color-orange-500);
+  --color-emerald-600: var(--color-orange-600);
+  --color-emerald-700: var(--color-orange-700);
+  --color-emerald-800: var(--color-orange-800);
+  --color-emerald-900: var(--color-orange-900);
+  --color-emerald-950: var(--color-orange-950);
+
+  --color-amber-50: var(--color-rose-50);
+  --color-amber-100: var(--color-rose-100);
+  --color-amber-200: var(--color-rose-200);
+  --color-amber-400: var(--color-rose-400);
+  --color-amber-500: var(--color-rose-500);
+  --color-amber-600: var(--color-rose-600);
+}
+
+[data-theme="rosas"] {
+  --theme-bg-image: url('/theme_rosas.png');
+  --color-emerald-50: var(--color-pink-50);
+  --color-emerald-100: var(--color-pink-100);
+  --color-emerald-200: var(--color-pink-200);
+  --color-emerald-300: var(--color-pink-300);
+  --color-emerald-400: var(--color-pink-400);
+  --color-emerald-500: var(--color-pink-500);
+  --color-emerald-600: var(--color-pink-600);
+  --color-emerald-700: var(--color-pink-700);
+  --color-emerald-800: var(--color-pink-800);
+  --color-emerald-900: var(--color-pink-900);
+  --color-emerald-950: var(--color-pink-950);
+
+  --color-amber-50: var(--color-stone-50);
+  --color-amber-100: var(--color-stone-100);
+  --color-amber-200: var(--color-stone-200);
+  --color-amber-400: var(--color-stone-400);
+  --color-amber-500: var(--color-stone-500);
+  --color-amber-600: var(--color-stone-600);
+}
+
+[data-theme="minimalist"] {
+  --color-emerald-50: var(--color-stone-100);
+  --color-emerald-100: var(--color-stone-200);
+  --color-emerald-200: var(--color-stone-300);
+  --color-emerald-300: var(--color-stone-400);
+  --color-emerald-400: var(--color-stone-500);
+  --color-emerald-500: var(--color-stone-600);
+  --color-emerald-600: var(--color-stone-700);
+  --color-emerald-700: var(--color-stone-800);
+  --color-emerald-800: var(--color-stone-900);
+  --color-emerald-900: var(--color-stone-950);
+  --color-emerald-950: #1c1917; /* stone-900 */
+
+  --color-amber-50: var(--color-yellow-50);
+  --color-amber-100: var(--color-yellow-100);
+  --color-amber-200: var(--color-yellow-200);
+  --color-amber-400: var(--color-yellow-400);
+  --color-amber-500: var(--color-yellow-500);
+  --color-amber-600: var(--color-yellow-600);
+}
+
+[data-theme="sunset"] {
+  --theme-bg-image: url('/theme_sunset.png');
+  --color-emerald-50: var(--color-fuchsia-50);
+  --color-emerald-100: var(--color-fuchsia-100);
+  --color-emerald-200: var(--color-fuchsia-200);
+  --color-emerald-300: var(--color-fuchsia-300);
+  --color-emerald-400: var(--color-fuchsia-400);
+  --color-emerald-500: var(--color-fuchsia-500);
+  --color-emerald-600: var(--color-fuchsia-600);
+  --color-emerald-700: var(--color-fuchsia-700);
+  --color-emerald-800: var(--color-fuchsia-800);
+  --color-emerald-900: var(--color-fuchsia-900);
+  --color-emerald-950: var(--color-fuchsia-950);
+
+  --color-amber-50: var(--color-orange-50);
+  --color-amber-100: var(--color-orange-100);
+  --color-amber-200: var(--color-orange-200);
+  --color-amber-400: var(--color-orange-400);
+  --color-amber-500: var(--color-orange-500);
+  --color-amber-600: var(--color-orange-600);
+}
+
+[data-theme="classic"] {
+  --theme-bg-image: url('/theme_classic.png');
+  --color-emerald-50: var(--color-amber-50);
+  --color-emerald-100: var(--color-amber-100);
+  --color-emerald-200: var(--color-amber-200);
+  --color-emerald-300: var(--color-amber-300);
+  --color-emerald-400: var(--color-amber-400);
+  --color-emerald-500: var(--color-amber-500);
+  --color-emerald-600: var(--color-amber-600);
+  --color-emerald-700: var(--color-amber-700);
+  --color-emerald-800: var(--color-amber-800);
+  --color-emerald-900: var(--color-amber-900);
+  --color-emerald-950: var(--color-amber-950);
+
+  --color-amber-50: var(--color-yellow-50);
+  --color-amber-100: var(--color-yellow-100);
+  --color-amber-200: var(--color-yellow-200);
+  --color-amber-400: var(--color-yellow-400);
+  --color-amber-500: var(--color-yellow-600);
+  --color-amber-600: var(--color-yellow-700);
+}
+
+[data-theme="meghivo6"] {
+  --color-emerald-50: #f4f8f6;
+  --color-emerald-100: #e2ebe5;
+  --color-emerald-200: #c6d6CD;
+  --color-emerald-300: #a1bca9;
+  --color-emerald-400: #7b9e87;
+  --color-emerald-500: #5c7c67;
+  --color-emerald-600: #466351;
+  --color-emerald-700: #3a4f42;
+  --color-emerald-800: #304036;
+  --color-emerald-900: #29352e;
+  --color-emerald-950: #151d19;
+
+  --color-amber-50: var(--color-orange-50);
+  --color-amber-100: var(--color-orange-100);
+  --color-amber-200: var(--color-orange-200);
+  --color-amber-400: var(--color-orange-400);
+  --color-amber-500: #d97706;
+  --color-amber-600: #b45309;
+}
+
+[data-theme="meghivo7"] {
+  --color-emerald-50: #fdf8f4;
+  --color-emerald-100: #fbeee0;
+  --color-emerald-200: #f5dcc4;
+  --color-emerald-300: #e8c49e;
+  --color-emerald-400: #c4956a;
+  --color-emerald-500: #a87246;
+  --color-emerald-600: #8c5a32;
+  --color-emerald-700: #6e4528;
+  --color-emerald-800: #5a3a24;
+  --color-emerald-900: #3d2818;
+  --color-emerald-950: #231710;
+
+  --color-amber-50: #fff8ed;
+  --color-amber-100: #ffecd0;
+  --color-amber-200: #ffd6a0;
+  --color-amber-400: #f59e0b;
+  --color-amber-500: #e07b00;
+  --color-amber-600: #c45e00;
+}
+
+[data-theme="meghivo8"] {
+  --color-emerald-50: #f8fafc;
+  --color-emerald-100: #f1f5f9;
+  --color-emerald-200: #e2e8f0;
+  --color-emerald-300: #cbd5e1;
+  --color-emerald-400: #94a3b8;
+  --color-emerald-500: #64748b;
+  --color-emerald-600: #475569;
+  --color-emerald-700: #334155;
+  --color-emerald-800: #1e293b;
+  --color-emerald-900: #0f172a;
+  --color-emerald-950: #020617;
+
+  --color-amber-500: #6366f1;
+  --color-amber-600: #4f46e5;
+}
+
+[data-theme="meghivo9"] {
+  --color-emerald-50: #fff1f2;
+  --color-emerald-100: #ffe4e6;
+  --color-emerald-200: #fecdd3;
+  --color-emerald-300: #fda4af;
+  --color-emerald-400: #fb7185;
+  --color-emerald-500: #f43f5e;
+  --color-emerald-600: #e11d48;
+  --color-emerald-700: #be123c;
+  --color-emerald-800: #9f1239;
+  --color-emerald-900: #881337;
+  --color-emerald-950: #4c0519;
+
+  --color-amber-500: #f43f5e;
+  --color-amber-600: #e11d48;
+}
