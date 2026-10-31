@@ -1,17 +1,42 @@
-# React + Vite
+# igen. – Esküvői okosmeghívók
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Magyar nyelvű React/Vite bemutatóoldal három kipróbálható meghívóval és demó adminfelülettel.
 
-Currently, two official plugins are available:
+## Futtatás a saját gépeden
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Node.js 24 és npm szükséges. A projekt mappájában:
 
-## React Compiler
+```bash
+npm ci
+npm run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Nyisd meg a terminálban kiírt helyi címet (alapértelmezés: `http://localhost:5173`).
+A főoldalról elérhető mindhárom meghívó és a saját felület. A demó adminnak nincs szüksége bejelentkezésre.
 
-## Expanding the ESLint configuration
+Meglévő klón frissítésekor előbb mentsd el a saját módosításaidat, majd:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# smart-wedding
+```bash
+git pull --ff-only origin main
+npm ci
+npm run dev
+```
+
+## GitHub Pages
+
+A projektoldalhoz készülő build:
+
+```bash
+npm run build -- --base=/smart-wedding/
+node scripts/prepare-pages.mjs
+```
+
+A `dist` mappa tartalma kerül a `gh-pages` ágra. A GitHub repó **Settings → Pages** oldalán a forrás legyen **Deploy from a branch**, az ág **gh-pages**, a könyvtár **/ (root)**. A GitHub a közzététel után itt jeleníti meg a működő webcímet.
+
+A demóútvonalakhoz külön `index.html` készül, ezért a közvetlen megnyitás és az oldalfrissítés statikus tárhelyen is működik. A szokásos `npm run build` továbbra is a domain gyökerére épít.
+
+## A demó határai
+
+A vendégek, visszajelzések, meghívóadatok és egyedi tervezési vázlatok csak az adott böngésző `localStorage` tárában maradnak meg. Más eszközön a megosztott link az alap demót mutatja. Ez nem éles, több ügyfelet kezelő adminrendszer. A korábbi PHP backend nincs bekötve.
+
+Ellenőrzés: `npm run build`, `npx eslint src/App.jsx src/main.jsx`. A teljes `npm run lint` a korábbi `app.js` és `src/pages/Admin.jsx` hibáit is jelzi.
